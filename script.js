@@ -23,3 +23,24 @@ function info(name,age){
 }
 console.log(info("Ali",23));
 
+
+
+function greet(name){
+    console.log(`Hello ${name}`)
+}
+greet("Zain")
+
+
+let num = 10;
+if(num%2){
+   console.log("number is odd")
+} else {
+    console.log("number is even")
+}
+
+let a = 7;
+if(a%2){
+    console.log("number is even")
+} 
+    console.log("number is odd")
+
