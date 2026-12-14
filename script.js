@@ -1,68 +1,152 @@
-let height = 130;
-if(height>=140){
-    console.log("you can ride")
-} else {
-    console.log("too short to ride")
+let day = 5;
+switch(day){
+    case 1:
+        console.log("monday")
+        break;
+        case 2:
+            console.log("tuesday")
+            break;
+            case 3:
+                console.log("wednesday")
+                break;
+                case 4:
+                    console.log("thrusday")
+                    break;
+                    case 5:
+                        console.log("friday")
+                        break;
+                        case 6:
+                            console.log("struday")
+                            break;
+                            case 7:
+                                console.log("sunday")
+                                break;
+                                default:
+                                    console.log("invalid day")
 }
 
-let num = 34;
-if(num%5===0){
-    console.log(`${num} is multiple of 5`)
-} else {
-    console.log(`${num} is not multiple of 5`)
+let  light = "off";
+switch(light){
+    case "green":
+        console.log("go")
+        break;
+        case "red":
+            console.log("stop")
+            break;
+            case "yellow":
+                console.log("start the engine")
+                break;
+                default:
+                    console.log("light is not working")
 }
 
-let a = 12;
-let b = 10;
-if(a>b){
-    console.log(`${a} is bigger`)
-} else {
-    console.log(`${b} is bigger`)
+let days = "sunday";
+switch(days){
+    case "saturday":
+    case "sunday":
+     console.log("weekend days")
+     break;
+     case "monday":
+     case "tuesday":
+     case "wednesday":
+     case "thursday":
+     case "friday":
+     console.log("Working days")
+     break;
+     default:
+        console.log("Invalid day")            
 }
 
-let total = 500;
-let obtained = 380;
-const percent = (obtained/total)*100;
-if(percent>=60){
-  console.log(`you passed ${percent}%`)
-} else {
-    console.log(`you failed ${percent}%`)
+let a = 5;
+let b = 2;
+let opreator = "+";
+let result = "";
+switch(opreator){
+    case "+":
+        result = a+b
+        console.log(result)
+        break;
+        case "-":
+            result = a-b
+            console.log(result)
+            break;
+            case "/":
+                result = a/b
+                console.log(result)
+                break;
+                case "*":
+                result = a*b
+                console.log(result)
+                break;
+                default:
+                    console.log("Enter correct opreator")
 }
 
-let stock = 0;
-if(stock>0){
-    console.log("In stock")
-} else {
-    console.log("Stock is finish")
+let order = "pending"
+switch(order){
+    case "pending":
+        console.log("⏳ Waiting for confirmation")
+        break;
+    case "confrimed":
+        console.log("✅ Order confirmed")
+        break;
+        case "shipped":
+            console.log("🚚 On the way")   
+        break;
+    case "delivered":
+        console.log("📦 Delivered")
+        break;
+    case "cancelled":
+        console.log("❌ Cancelled")
+        break;
+    default:
+        console.log("Unknown status")             
 }
 
- const day = "monday";
- if(day==="saturday" || day==="sunday"){
-    console.log("weekend days")
- } else {
-    console.log("not weekend days")
- }
+let month = "july"
+switch(month){
+    case "December":
+    case "january":
+    case "February":
+        console.log("Winter ❄️")   
+        break;
+        
+    case "March":
+    case "April":
+            console.log("Spring 🌸")   
+            break;
+            
+    case "May":
+    case "June":
+    case "july":
+    case "August":
+              console.log("Summer ☀️")  
+              break;
+        default:
+            console.log("Autumn 🍂")
+}
 
- const age = 75;
- if(age>=18 && age<=60){
-    console.log("Eligible for job")
- } else {
-    console.log("Not eligible for job")
- }
-  const username = "Anas123";
-  const password = 1345;
-  if(username==="Anas123" && password===12345){
-    console.log("Valid user")
-  } else {
-    console.log("Invalid user")
-  }
 
-  const balance = 2000;
-  let withdraw = 3000;
-  let res = (balance-withdraw);
-  if(balance>=withdraw){
-    console.log(`Withdraw. Remaining: ${res}Rs`)
-  } else {
-    console.log("Inficiant balance")
-  }
-  
+for(let i=1; i<=10; i++){
+    if(i%2===0){
+        console.log(i)
+    }
+}
+
+
+  for(let i=0; i<=10; i++){
+    if(i%2!==0){
+        console.log(i)
+    }
+}
+
+
+for(let i=0; i<=10; i++){
+    if(i%2===0){
+        console.log(`${i} is even`)
+    } else {
+        console.log(`${i} is odd`)
+    }
+}
+
+
