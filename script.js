@@ -1,26 +1,28 @@
-function sum(...sum){
-     let total = 0;
-    for(let i=0; i<sum.length; i++){
-        total = total + sum[i];
+function getDiscount(discount){
+    return function(price){
+     return price - price*(discount/100)
     }
-    return total;
-}
-    console.log(sum(10,20,30))
+} 
+ let price = getDiscount(20)
+console.log(price(1000))
 
-function average(...marks){
-    let total = 0;
-    for(let i=0; i<marks.length; i++){
-        total = total+marks[i]
+function inner(){
+    const message = "Wellcome to outer";
+    function outer(){
+      console.log(message)
     }
-    return total/marks.length;
+    return outer;
 }
- console.log(average(10,20,30))
+const myFnc = inner();
+myFnc();
 
-function multiplyAll(...nums){
-  let total = 1;
-  for(let i=0; i<nums.length; i++){
-    total *= nums[i];
-  }
-  return total;
+function getScore(){
+    let score = 0;
+    return function(){
+        score += 10;
+        console.log("Score: " + score)
+    }
 }
- console.log(multiplyAll(2,1,30))
+const addPoint = getScore(10)
+addPoint();
+addPoint();
