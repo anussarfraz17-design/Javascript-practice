@@ -1,20 +1,56 @@
-const num = [10, 20, 30, 40];
-let total = 0;
-num.forEach(function(n){
-    total += n
+const colors = ["red", "green", "blue"];
+colors.forEach(function(color){
+   console.log(color)
 })
-console.log(total)
 
-const number = [1200, 450, 800, 300];
-let sum = 0;
-number.forEach(function(n){
-  sum += n
+const friends = ["Ali", "Sara", "Bilal"];
+friends.forEach(function(name){
+    console.log(`${name} is invited to the party 🎉`)
 })
-console.log(`Your total expense is ${sum}`)
 
-const n = [70, 80, 90];
-let Total = 0;
-n.forEach(function(n){
-  Total +=  n;
+const runners = ["Ahmed", "Zara", "Usman"];
+runners.forEach(function(name,index){
+    console.log(`Position ${index+1}: ${name}`)
 })
-console.log(Total/n)
+
+const kgs = [1, 2.5, 5]; 
+kgs.forEach(function(kg){
+   const grams = kg * 1000 
+   console.log(`${kg}kg = ${grams}g`)
+})
+
+const runs = [45, 12, 78, 30, 5]; 
+let totalRuns = 0;
+runs.forEach(function(r){
+    totalRuns = totalRuns + r;
+});
+ console.log(`Total Runs : ${totalRuns}`)
+
+const temps = [18, 32, 41, 25, 9];
+temps.forEach(function(temp){
+   if(temp>35){
+        console.log(temp + "°C → Very hot 🔥");
+   } else if(temp<15){
+      console.log(temp + "°C → Cold ❄️");
+   } else {
+      console.log(temp + "°C → Pleasant 🌤️");
+   }
+});
+
+const attendance = ["P", "A", "P", "P", "A", "P"];
+let count = 0;
+attendance.forEach(function(present){
+  if(present==="P"){
+    count++
+  } 
+});
+  console.log(`Present :${count} out of ${attendance.length} days`)
+
+const word = "Islamabad";
+let vowels = 0;
+  word.split("").forEach((letter)=>{
+     if("aeiou".includes(letter)){
+      vowels++
+     }
+  })
+  console.log(`vowels: ${vowels}`)
